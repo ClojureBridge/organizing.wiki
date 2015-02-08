@@ -1,0 +1,1 @@
+**This page has moved to https://github.com/ClojureBridge/organizing/blob/master/TA%20Training.md**
